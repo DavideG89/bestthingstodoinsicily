@@ -82,3 +82,27 @@ Sedici immagini uniche importate nella Libreria media: i campi memorizzano ID e 
 Import eseguito con `wp eval-file tools/import-homepage.php`. Non ripeterlo per aggiornare testi: interrompe l'esecuzione se trova già i dati SCF, preservando modifiche editoriali. Le precedenti opzioni di pagina iniziale sono conservate in `bt_home_import_previous_settings`; la migrazione non ha eliminato pagine precedenti. Il file seed serve per nuovi ambienti vuoti; per SiteGround migrare il database con i media e sostituire gli URL con strumenti WordPress appropriati.
 
 Verifica tecnica: lint PHP; rendering con WordPress; otto sezioni, sei card e otto vantaggi; testi confrontati con lo snapshot approvato (normalizzando la formattazione dei paragrafi); immagini valide, noindex, escaping H1 e assenza di fallback per sezioni vuote. Nessuna verifica browser.
+
+
+### Build Tailwind e SCSS — 10 dicembre 2026
+
+Dalla radice del repository, con Node.js 22 o successivo:
+
+```sh
+npm ci
+npm run dev
+# Prima del caricamento sul server:
+npm run build
+```
+
+`dev` osserva SCSS, PHP e JS e ricompila; interrompere con Ctrl+C. Non avvia WordPress: Local rimane il server.
+
+- `assets/scss/_tokens.scss`: fonte dei token condivisi (colori, font, scala tipografica e unità di spaziatura).
+- `assets/scss/main.scss`: entrypoint Sass; `_existing.scss` conserva il CSS approvato. Estrarre progressivamente gli stili in componenti, senza riscrivere il layout in questa fase.
+- `assets/scss/components/_header.scss`: stili del logo/header aggiunti dal proprietario.
+- `assets/tailwind.css`: entrypoint Tailwind 4, mapping dei token e sorgenti PHP/JS esplicite; preview esclusa. Sass e Tailwind si compilano separatamente, senza passare direttive Tailwind a Sass.
+- `assets/css/{tokens,main,tailwind}.css`: output generati e versionati. Non modificarli a mano. Caricare tutti e tre con il tema; sul server non serve Node o node_modules.
+
+Tailwind non carica Preflight, per conservare il reset approvato. Esempi di utility: `bg-navy`, `text-gold`, `font-heading`, `text-hero`, `grid`, `md:grid-cols-2`. Scrivere classi complete nelle mappe delle varianti. Gli stili esistenti sono ancora CSS semantico non stratificato e prevalgono sulle utility stratificate in caso di conflitto: durante la migrazione rimuovere la vecchia dichiarazione equivalente, non aggiungere `!important`.
+
+Il tema esistente non è stato convertito integralmente in utility. Controlli di questa fase: build produzione e lint PHP; nessuna verifica browser né deploy automatico.

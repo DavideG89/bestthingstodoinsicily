@@ -11,6 +11,12 @@ $white: #ffffff;
 // Unica fonte dei valori: esporre queste proprietà anche a Tailwind
 // quando verrà configurata la build, senza duplicare i codici colore.
 :root {
+  --font-heading-family: "Lora", Georgia, serif;
+  --font-body-family: "Source Sans 3", Arial, sans-serif;
+  --color-pale: #f2f6f8;
+  --color-line: #d7e1e7;
+  --color-muted: #415b6c;
+  --space-unit: 0.25rem;
   --font-size-body: 1.125rem;
   --font-size-small: 1rem;
   --font-size-hero: clamp(2.25rem, 1.6rem + 2.5vw, 3.25rem);
@@ -33,4 +39,4 @@ $white: #ffffff;
 }
 
 // Non usare oro su bianco per testo o controlli senza verificare il contrasto.
-// Font proposti, non ancora approvati/installati: Lora + Source Sans 3.
+// Font approvati: Lora + Source Sans 3.

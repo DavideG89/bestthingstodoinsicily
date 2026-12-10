@@ -1,0 +1,26 @@
+/* Separate Tailwind entrypoint: never process this file with Sass.
+   No Preflight: preserve the approved theme reset and existing layout. */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities) source(none);
+@source "../*.php";
+@source "../inc/**/*.php";
+@source "../template-parts/**/*.php";
+@source "./js/**/*.js";
+
+@theme inline {
+  --color-navy: var(--color-brand-navy);
+  --color-brand: var(--color-brand-blue);
+  --color-brand-bright: var(--color-brand-blue-bright);
+  --color-gold: var(--color-brand-gold);
+  --color-gold-accessible: var(--color-gold-on-light);
+  --color-surface: var(--color-on-dark);
+  --font-heading: var(--font-heading-family);
+  --font-body: var(--font-body-family);
+  --text-body: var(--font-size-body);
+  --text-hero: var(--font-size-hero);
+  --text-section: var(--font-size-section);
+  --text-card: var(--font-size-card);
+  --text-lead: var(--font-size-lead);
+  --spacing: var(--space-unit);
+}

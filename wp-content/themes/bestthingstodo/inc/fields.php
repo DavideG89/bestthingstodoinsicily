@@ -87,6 +87,8 @@ function bt_theme_register_fields() {
 		bt_theme_field( 'closing', 'text', 'Claim conclusivo', 'textarea', array( 'rows' => 3, 'new_lines' => '' ) ),
 	), 1 );
 
+
+	
 	acf_add_local_field_group( array(
 		'key' => 'group_bt_home_sections',
 		'title' => 'Homepage — sezioni',
@@ -99,7 +101,7 @@ function bt_theme_register_fields() {
 				'instructions' => 'Definizioni gestite nel tema. Inserire i testi approvati e riordinare trascinando le sezioni. Le modifiche salvate aggiornano la homepage. Il testo vuoto non viene sostituito automaticamente con quello del prototipo.',
 			) ),
 		),
-		'location' => array( array( array( 'param' => 'page_type', 'operator' => '==', 'value' => 'front_page' ) ) ),
+		'location' => array( array( array( 'param' => 'post_type', 'operator' => '==', 'value' => 'page' ) ) ),
 		'position' => 'normal',
 		'style' => 'default',
 		'active' => true,

@@ -1,0 +1,21 @@
+{
+  "name": "bestthingstodo",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build:scss": "sass --no-source-map --style=compressed wp-content/themes/bestthingstodo/assets/scss/design-tokens.scss:wp-content/themes/bestthingstodo/assets/css/tokens.css wp-content/themes/bestthingstodo/assets/scss/main.scss:wp-content/themes/bestthingstodo/assets/css/main.css",
+    "build:tailwind": "tailwindcss -i wp-content/themes/bestthingstodo/assets/tailwind.css -o wp-content/themes/bestthingstodo/assets/css/tailwind.css --minify",
+    "build": "npm run build:scss && npm run build:tailwind",
+    "dev": "concurrently -k \"npm:watch:scss\" \"npm:watch:tailwind\"",
+    "watch:scss": "npm run build:scss -- --watch",
+    "watch:tailwind": "npm run build:tailwind -- --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "concurrently": "^10.1.0",
+    "sass": "^1.109.0",
+    "tailwindcss": "^4.3.5"
+  }
+}
