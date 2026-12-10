@@ -1,0 +1,216 @@
+[
+  {
+    "acf_fc_layout": "hero",
+    "title": "We help you experience the best things to do in Sicily",
+    "highlight": "Sicily",
+    "image": {
+      "source": "https://bestthingstodoinsicily.com/wp-content/uploads/2020/04/Private-Tour-Sicily-r-1024x683.jpg",
+      "alt": "Travelers overlooking the sea and waterfront houses in Sicily"
+    },
+    "image_position": "center"
+  },
+  {
+    "acf_fc_layout": "statement",
+    "text": "Live a memorable, relaxing, and deeply authentic experience in Sicily—whether discovering a breathtaking island, savoring terrific food and wine, connecting with locals or long-lost relatives, and sharing the joy with the people you love."
+  },
+  {
+    "acf_fc_layout": "media_text",
+    "title": "Finest Real Sicily. Shared With Love Since 2012.",
+    "body": "<p>As native Sicilian travel specialists, we take pride in sharing with you the best things to do in Sicily and the most authentic culture of our beloved island. Since 2012, we have helped travelers visit Sicily through personalized private tours—for couples, families, groups of friends, and organizations—as well as carefully designed small group tours, each offering a high-quality Sicilian experience and exceptional value.</p><p>Rather than leaving our homeland as so many must, we chose to stay—investing our courage and love into sharing the true soul of Sicily with the world. That bond gave life to the Community of Sicily Lovers, uniting people who want to experience the real Sicily like locals and feel like part of our family.</p>",
+    "signature": "Gianca & Rosella",
+    "anchor": "our-story",
+    "media_side": "left",
+    "media_type": "video",
+    "image": {
+      "source": "https://bestthingstodoinsicily.com/wp-content/uploads/2020/04/palermo-tour-4.jpg",
+      "alt": "Gianca and Rosella sharing Sicilian street food in Palermo"
+    },
+    "video_url": "https://www.youtube.com/watch?v=tvCxsYGMzpw"
+  },
+  {
+    "acf_fc_layout": "media_text",
+    "title": "Some journeys bring you home.",
+    "body": "<p>For those with Sicilian roots, every tour booked with us also includes complimentary ancestry research, helping you reconnect with your family history, discover the places where your story began, and, when possible, meet distant relatives still living in Sicily.</p>",
+    "signature": "",
+    "anchor": "",
+    "media_side": "right",
+    "media_type": "image",
+    "image": {
+      "source": "https://bestthingstodoinsicily.com/wp-content/uploads/2020/04/ancestry-tour-sicily-r-1024x576.jpg",
+      "alt": "A family looking through photographs and family history together"
+    },
+    "video_url": ""
+  },
+  {
+    "acf_fc_layout": "offers",
+    "intro": "Are you ready to feel the Sicilian good vibes, restore your soul, and enjoy yourself to the fullest?",
+    "title": "Explore our Sicily Tours & Experiences",
+    "items": [
+      {
+        "title": "Private Tour Packages",
+        "description": "Ready-to-book 7-, 10-, or 14-day Sicily journeys, flexible to your needs",
+        "image": {
+          "source": "https://bestthingstodoinsicily.com/wp-content/uploads/2020/04/Private-Tour-Sicily-r-1024x683.jpg",
+          "alt": ""
+        },
+        "link": {
+          "url": "pending.html",
+          "title": "Explore itineraries",
+          "target": ""
+        }
+      },
+      {
+        "title": "Custom Private Tours",
+        "description": "Have specific ideas? We’ll shape a 100% bespoke itinerary with you from scratch",
+        "image": {
+          "source": "https://bestthingstodoinsicily.com/wp-content/uploads/2020/08/tour-of-sicily-customization-2-r.jpg",
+          "alt": ""
+        },
+        "link": {
+          "url": "planner.html?type=private",
+          "title": "Design your trip",
+          "target": ""
+        }
+      },
+      {
+        "title": "Sicilian Ancestry Tours",
+        "description": "Discover your roots with free family research included",
+        "image": {
+          "source": "https://bestthingstodoinsicily.com/wp-content/uploads/2020/04/ancestry-tour-sicily-r-1024x576.jpg",
+          "alt": ""
+        },
+        "link": {
+          "url": "pending.html",
+          "title": "Trace your roots",
+          "target": ""
+        }
+      },
+      {
+        "title": "Small Group Tours",
+        "description": "Our signature 13-day “Sicily Lovers’ Tour” for intimate groups of ~20 travelers",
+        "image": {
+          "source": "https://bestthingstodoinsicily.com/wp-content/uploads/2022/08/Sicily-Lovers-Tour-q-1024x1024.jpeg",
+          "alt": ""
+        },
+        "link": {
+          "url": "pending.html",
+          "title": "View dates & itinerary",
+          "target": ""
+        }
+      },
+      {
+        "title": "Corporate Trips & Events",
+        "description": "Incentive travel, meetings & team building",
+        "image": {
+          "source": "https://bestthingstodoinsicily.com/wp-content/uploads/2020/04/corporate-events-sicily-r-1024x684.jpg",
+          "alt": ""
+        },
+        "link": {
+          "url": "pending.html",
+          "title": "Plan your event",
+          "target": ""
+        }
+      },
+      {
+        "title": "100% Handmade in Sicily Store",
+        "description": "Authentic Sicilian crafts shipped worldwide",
+        "image": {
+          "source": "https://bestthingstodoinsicily.com/wp-content/uploads/2021/08/Made-in-sicily-online-store-2r-1-1024x683.jpg",
+          "alt": ""
+        },
+        "link": {
+          "url": "https://sicilylover.com/",
+          "title": "Visit the online store",
+          "target": ""
+        }
+      }
+    ]
+  },
+  {
+    "acf_fc_layout": "benefits",
+    "title": "Why should you choose us?",
+    "items": [
+      {
+        "title": "Native Specialists, Zero Middlemen",
+        "description": "High-quality services with the best value for your money—direct from Sicily with no third-party markups.",
+        "icon": {
+          "source": "assets/icons/native-specialists.jpeg",
+          "alt": ""
+        }
+      },
+      {
+        "title": "Our Personal Touch",
+        "description": "We personally design your journey to share the most authentic side of our beloved island—you’ll absorb the true Sicilian atmosphere and feel like family!",
+        "icon": {
+          "source": "assets/icons/personal-touch.png",
+          "alt": ""
+        }
+      },
+      {
+        "title": "Sicily Highlights & Off-the-Beaten-Path Gems",
+        "description": "Thoughtful itineraries blending famous landmarks with hidden spots and memorable, hands-on experiences alongside local Sicilians.",
+        "icon": {
+          "source": "assets/icons/sicily-highlights.jpeg",
+          "alt": ""
+        }
+      },
+      {
+        "title": "Eat Like a Local",
+        "description": "Savor an endless variety of high-quality Sicilian dishes across traditional restaurants, family tables, and local food producers—cooked with passion by the people who know these flavors best.",
+        "icon": {
+          "source": "assets/icons/eat-like-a-local.png",
+          "alt": ""
+        }
+      },
+      {
+        "title": "Finest Hotels with Exceptional Value",
+        "description": "Relax in vetted boutique hotels, historic residences, and 4- & 5-star properties—always located right in the heart of historic towns or steps from the sea.",
+        "icon": {
+          "source": "assets/icons/finest-hotels.jpeg",
+          "alt": ""
+        }
+      },
+      {
+        "title": "Fluent English-Speaking Guides, Drivers & Tour Leaders",
+        "description": "Enjoy deep cultural storytelling and zero language gaps—with deeply knowledgeable local guides and dedicated daily support helping you connect effortlessly with Sicilians.",
+        "icon": {
+          "source": "assets/icons/english-speaking-guides.png",
+          "alt": ""
+        }
+      },
+      {
+        "title": "True Flexibility & Dedicated Care",
+        "description": "We listen closely to your needs—from the moment you reach out to your time on the road—adapting effortlessly to your style, pace, and preferences so you feel completely at ease.",
+        "icon": {
+          "source": "assets/icons/dedicated-care.jpeg",
+          "alt": ""
+        }
+      },
+      {
+        "title": "Complimentary Sicilian Ancestry Research",
+        "description": "Have Sicilian roots? Every tour includes free family history research to help you trace your heritage, visit your ancestral towns, and—whenever possible—meet living relatives in Sicily.",
+        "icon": {
+          "source": "assets/icons/ancestry-research.png",
+          "alt": ""
+        }
+      }
+    ]
+  },
+  {
+    "acf_fc_layout": "reviews",
+    "title": "WHAT OUR GUESTS SAY",
+    "intro": "Watch our guests’ experiences and read their verified reviews.",
+    "image": {
+      "source": "https://bestthingstodoinsicily.com/wp-content/uploads/2020/04/Best-things-to-do-in-Sicily-video-review.jpg",
+      "alt": "Travelers sharing a meal with their Sicilian hosts"
+    },
+    "video_url": "",
+    "tripadvisor_url": "https://www.tripadvisor.com/Attraction_Review-g187886-d17456303-Reviews-Best_Things_to_Do_in_Sicily-Sicily.html"
+  },
+  {
+    "acf_fc_layout": "closing",
+    "title": "Start exploring our website and discover all the Best Things to Do in Sicily!",
+    "text": "We look forward to taking care of you and helping you enjoy an experience of a lifetime!",
+    "use_offer_links": 1
+  }
+]

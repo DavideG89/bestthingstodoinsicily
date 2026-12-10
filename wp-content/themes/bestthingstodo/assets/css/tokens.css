@@ -1,0 +1,22 @@
+/* Generated from ../scss/_tokens.scss; regenerate after token edits. */
+:root {
+  --font-size-body: 1.125rem;
+  --font-size-small: 1rem;
+  --font-size-hero: clamp(2.25rem, 1.6rem + 2.5vw, 3.25rem);
+  --font-size-section: clamp(1.75rem, 1.4rem + 1.3vw, 2.25rem);
+  --font-size-card: clamp(1.375rem, 1.2rem + .5vw, 1.5rem);
+  --font-size-lead: clamp(1.25rem, 1.1rem + .5vw, 1.5rem);
+  --font-weight-heading: 500;
+  --font-weight-emphasis: 600;
+  --line-height-body: 1.65;
+  --line-height-heading: 1.3;
+
+  --color-brand-navy: #002a46;
+  --color-brand-blue: #005b97;
+  --color-brand-blue-bright: #0071bc;
+  --color-brand-gold: #e6c06d;
+  --color-gold-on-light: #85621c;
+  --color-surface: #ffffff;
+  --color-text: #002a46;
+  --color-on-dark: #ffffff;
+}
