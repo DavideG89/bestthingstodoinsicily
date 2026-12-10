@@ -1,0 +1,15 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+node_modules/
+vendor/
+*.log
+*.sql
+*.sql.gz
+wp-config.php
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+backups/
+local-config/
